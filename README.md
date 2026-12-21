@@ -20,6 +20,7 @@ The proposal builds on [distant](https://github.com/chipsenkbeil/distant), which
 | [Roadmap](docs/roadmap.md) | Five phases, each with a test that proves it works |
 | [Non-goals](docs/non-goals.md) | What WSP deliberately leaves out |
 | [Risks and open questions](docs/risks.md) | What could go wrong and what is undecided |
+| [Field test](docs/field-test.md) | distant against a real Linux VM: what worked and the bugs found |
 | [Next steps and sources](docs/next-steps.md) | What happens next and where the facts come from |
 
 ## Building the docs locally

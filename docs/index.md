@@ -52,6 +52,12 @@ The proposal builds WSP on [distant](https://github.com/chipsenkbeil/distant), a
 
     What could go wrong, how to handle it, and what is still undecided.
 
+-   :material-test-tube: **[Field test](field-test.md)**
+
+    ---
+
+    distant against a real Linux VM: an edit-and-build loop works, and 8 bugs found along the way.
+
 </div>
 
 Also see [Non-goals](non-goals.md) and [Next steps and sources](next-steps.md).
