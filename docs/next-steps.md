@@ -2,7 +2,8 @@
 
 ## Next steps
 
-- [ ] Install distant on a Mac and one UTM Linux VM; run `distant launch ssh://<vm>`, then try `distant shell` and the file commands
+- [x] Install distant on a Mac and one UTM Linux VM, launch it over SSH, and exercise files, search, watching, processes and a build ([field test](field-test.md))
+- [ ] Report the [field-test bugs](field-test.md#bugs-and-rough-edges) on distant's issue tracker
 - [ ] Open an issue on distant describing WSP, the MCP adapter and scoping, and ask which parts the maintainer would accept upstream
 - [ ] Build the P0 MCP adapter on distant's Rust client against the VM
 - [ ] Answer the [open questions](risks.md#open-questions) before starting P1
