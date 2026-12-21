@@ -1,0 +1,77 @@
+site_name: WSP — Workspace Server Protocol
+site_description: A proposal for an open, versioned protocol for remote development workspaces, built on distant.
+site_url: https://carlosferreyra.github.io/wsp-server/
+repo_url: https://github.com/carlosferreyra/wsp-server
+repo_name: carlosferreyra/wsp-server
+edit_uri: edit/main/docs/
+
+nav:
+  - Overview: index.md
+  - Problem: problem.md
+  - Prior art: prior-art.md
+  - Why distant: why-distant.md
+  - Design: design.md
+  - Roadmap: roadmap.md
+  - Non-goals: non-goals.md
+  - Risks and open questions: risks.md
+  - Next steps and sources: next-steps.md
+
+theme:
+  name: material
+  icon:
+    logo: material/server-network
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/carlosferreyra/wsp-server
+
+copyright: WSP proposal — draft, 2026-12-20
